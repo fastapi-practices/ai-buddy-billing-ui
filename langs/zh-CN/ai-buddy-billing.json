@@ -3,6 +3,7 @@
   "usage": {
     "title": "用量与账单",
     "usageTime": "用量时间",
+    "source": "用量来源",
     "conversation": "对话 ID",
     "status": "账本状态",
     "startTime": "开始时间",
@@ -21,6 +22,11 @@
     "reasoningTokens": "推理输出 token",
     "audioTokens": "音频 token（入/出/缓存）",
     "pricing": "计价"
+  },
+  "usageSource": {
+    "message": "对话消息",
+    "prompt_polish": "提示词润色",
+    "vision_ocr": "视觉 OCR"
   },
   "price": {
     "title": "模型价格",

@@ -614,6 +614,13 @@ export function useLedgerColumns(
       formatter: 'formatDateTime',
     },
     {
+      field: 'usage_source',
+      title: $t('ai-buddy-billing.usage.source'),
+      formatter: ({ cellValue }) =>
+        $t(`ai-buddy-billing.usageSource.${cellValue}`),
+      minWidth: 128,
+    },
+    {
       field: 'user_id',
       title: $t('ai-buddy-billing.account.userId'),
       width: 100,

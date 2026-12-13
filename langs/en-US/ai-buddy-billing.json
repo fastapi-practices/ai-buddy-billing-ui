@@ -3,6 +3,7 @@
   "usage": {
     "title": "Usage & Billing",
     "usageTime": "Usage Time",
+    "source": "Usage Source",
     "conversation": "Conversation ID",
     "status": "Ledger Status",
     "startTime": "Start Time",
@@ -21,6 +22,11 @@
     "reasoningTokens": "Reasoning Tokens",
     "audioTokens": "Audio Tokens (in/out/cache)",
     "pricing": "Pricing"
+  },
+  "usageSource": {
+    "message": "Conversation message",
+    "prompt_polish": "Prompt polish",
+    "vision_ocr": "Vision OCR"
   },
   "price": {
     "title": "Model Prices",
